@@ -1,0 +1,5 @@
+This is a basic understanding of git workflow
+
+create a local repo 
+create some files and poplulate
+initialize git on the local pc 
